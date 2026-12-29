@@ -7,7 +7,7 @@ const pages=["home","about","games","shop","learn","community","tools","partners
 const titles={home:"FOCITO｜小小聚焦，大大世界",about:"品牌理念與價值｜FOCITO",games:"一起玩遊戲｜FOCITO",shop:"教具與商店｜FOCITO",learn:"親子教學與知識｜FOCITO",community:"親子陪伴｜FOCITO",tools:"免費親子工具｜FOCITO",partners:"合作夥伴｜FOCITO",contact:"聯絡我們｜FOCITO"};
 const safeUrl=(value,hosts)=>{try{const u=new URL(value);return u.protocol==="https:"&&(!hosts||hosts.includes(u.hostname))?u.href:""}catch{return ""}};
 const email=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.email||"")?config.email:"tsukidesignlab@gmail.com";
-const officialIG=safeUrl(config.instagramProfile,["instagram.com","www.instagram.com"])||"https://www.instagram.com/focito_offcial/";
+const officialIG=safeUrl(config.instagramProfile,["instagram.com","www.instagram.com"])||"https://www.instagram.com/focito_official/";
 const shopUrl=safeUrl(config.shopUrl);
 let currentPage=document.body.dataset.page||"home",toastTimer=0;
 function toast(message){const n=$("[data-toast]");if(!n)return;n.textContent=message;n.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>n.classList.remove("show"),2000)}
